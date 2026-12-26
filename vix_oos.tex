@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Out-of-sample forecasts of daily realised variance}\label{tab:oos}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Mean squared error} & \multicolumn{2}{c}{QLIKE}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Model & Ratio to HAR & $p$ & Ratio to HAR & $p$\\
+\midrule
+HAR & 1.000 & -- & 1.000 & --\\
+HAR with EPU & 0.998 & 0.777 & 1.001 & 0.872\\
+HAR with India VIX & 0.942 & $<0.001$ & 0.944 & 0.014\\
+HAR with EPU and India VIX & 0.946 & 0.001 & 0.949 & 0.024\\
+\bottomrule
+\end{tabular}
+\tabnote{One-day-ahead forecasts for 733 sessions from a rolling window of 500 sessions. Ratios below one favour the extended model. The $p$-values are from two-sided Diebold--Mariano tests against the HAR model with Newey--West standard errors.}
+\end{table}
